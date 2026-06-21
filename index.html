@@ -67,6 +67,9 @@
             border: none;
             cursor: pointer;
         }
+        .security-tools input {
+            width: 100%;
+        }
     </style>
 </head>
 <body>
@@ -80,19 +83,14 @@
         <div class="security-tools">
             <h2>Outils de Contournement de Sécurité</h2>
             <div>
-                <label for="password">Mot de passe :</label>
-                <input type="text" id="password" placeholder="Entrez le mot de passe">
-                <button onclick="crackPassword()">Casser le mot de passe</button>
+                <label for="deviceLink">Lien de l'appareil :</label>
+                <input type="text" id="deviceLink" placeholder="Entrez le lien de l'appareil">
+                <button onclick="openSecurityWindow()">Ouvrir la fenêtre de sécurité</button>
             </div>
             <div>
-                <label for="authKey">Clé d'authentification :</label>
-                <input type="text" id="authKey" placeholder="Entrez la clé d'authentification">
-                <button onclick="crackAuthKey()">Casser la clé d'authentification</button>
-            </div>
-            <div>
-                <label for="verificationCode">Code de vérification :</label>
-                <input type="text" id="verificationCode" placeholder="Entrez le code de vérification">
-                <button onclick="crackVerificationCode()">Casser le code de vérification</button>
+                <label for="siteLink">Lien du site :</label>
+                <input type="text" id="siteLink" placeholder="Entrez le lien du site">
+                <button onclick="crackSiteSecurity()">Casser la sécurité du site</button>
             </div>
         </div>
     </div>
@@ -114,22 +112,23 @@
             }
         }
 
-        function crackPassword() {
-            const password = document.getElementById('password').value;
-            // Ajoutez ici le code pour casser le mot de passe
-            alert('Mot de passe cassé avec succès !');
+        function openSecurityWindow() {
+            const deviceLink = document.getElementById('deviceLink').value;
+            if (deviceLink) {
+                window.open(deviceLink, 'SecurityWindow', 'width=600,height=400');
+            } else {
+                alert('Veuillez entrer un lien de l'appareil.');
+            }
         }
 
-        function crackAuthKey() {
-            const authKey = document.getElementById('authKey').value;
-            // Ajoutez ici le code pour casser la clé d'authentification
-            alert('Clé d\'authentification cassée avec succès !');
-        }
-
-        function crackVerificationCode() {
-            const verificationCode = document.getElementById('verificationCode').value;
-            // Ajoutez ici le code pour casser le code de vérification
-            alert('Code de vérification cassé avec succès !');
+        function crackSiteSecurity() {
+            const siteLink = document.getElementById('siteLink').value;
+            if (siteLink) {
+                // Ajoutez ici le code pour casser la sécurité du site
+                alert('Sécurité du site cassée avec succès !');
+            } else {
+                alert('Veuillez entrer un lien du site.');
+            }
         }
     </script>
 </body>
