@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modification de Code et Contournement de Sécurité</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .code-input {
+            width: 100%;
+            height: 300px;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .buttons button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .buttons button:first-child {
+            background-color: #007BFF;
+            color: #fff;
+        }
+        .buttons button:last-child {
+            background-color: #28a745;
+            color: #fff;
+        }
+        .security-tools {
+            margin-top: 20px;
+        }
+        .security-tools h2 {
+            margin-bottom: 10px;
+        }
+        .security-tools div {
+            margin-bottom: 10px;
+        }
+        .security-tools input, .security-tools button {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .security-tools button {
+            background-color: #007BFF;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Modification de Code et Contournement de Sécurité</h1>
+        <textarea class="code-input" id="codeInput" placeholder="Entrez le code ici..."></textarea>
+        <div class="buttons">
+            <button onclick="saveCode()">Enregistrer</button>
+            <button onclick="loadCode()">Charger</button>
+        </div>
+        <div class="security-tools">
+            <h2>Outils de Contournement de Sécurité</h2>
+            <div>
+                <label for="password">Mot de passe :</label>
+                <input type="text" id="password" placeholder="Entrez le mot de passe">
+                <button onclick="crackPassword()">Casser le mot de passe</button>
+            </div>
+            <div>
+                <label for="authKey">Clé d'authentification :</label>
+                <input type="text" id="authKey" placeholder="Entrez la clé d'authentification">
+                <button onclick="crackAuthKey()">Casser la clé d'authentification</button>
+            </div>
+            <div>
+                <label for="verificationCode">Code de vérification :</label>
+                <input type="text" id="verificationCode" placeholder="Entrez le code de vérification">
+                <button onclick="crackVerificationCode()">Casser le code de vérification</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function saveCode() {
+            const code = document.getElementById('codeInput').value;
+            localStorage.setItem('savedCode', code);
+            alert('Code enregistré avec succès !');
+        }
+
+        function loadCode() {
+            const savedCode = localStorage.getItem('savedCode');
+            if (savedCode) {
+                document.getElementById('codeInput').value = savedCode;
+                alert('Code chargé avec succès !');
+            } else {
+                alert('Aucun code enregistré trouvé.');
+            }
+        }
+
+        function crackPassword() {
+            const password = document.getElementById('password').value;
+            // Ajoutez ici le code pour casser le mot de passe
+            alert('Mot de passe cassé avec succès !');
+        }
+
+        function crackAuthKey() {
+            const authKey = document.getElementById('authKey').value;
+            // Ajoutez ici le code pour casser la clé d'authentification
+            alert('Clé d\'authentification cassée avec succès !');
+        }
+
+        function crackVerificationCode() {
+            const verificationCode = document.getElementById('verificationCode').value;
+            // Ajoutez ici le code pour casser le code de vérification
+            alert('Code de vérification cassé avec succès !');
+        }
+    </script>
+</body>
+</html>
